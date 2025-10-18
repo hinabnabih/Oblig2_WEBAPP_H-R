@@ -1,0 +1,27 @@
+@model IEnumerable<AvailableDay>
+
+<div class="container">
+    <table class="table table-striped">
+        <tr>
+            <th>Date</th>
+            <th>Healthcare Worker</th>
+            <th>Notes</th>
+            <th>Actions</th>
+        </tr>
+        @foreach (var day in Model)
+        {
+            <tr>
+                <td>@day.Date.ToShortDateString()</td>
+                <td>@day.HealthcareWorker</td>
+                <td>@day.Notes</td>
+                <td>
+                    <a asp-controller="AvailableDay" asp-action="Update" asp-route-id="@day.AvailableDayId">Update</a> |
+                    <a asp-controller="AvailableDay" asp-action="Delete" asp-route-id="@day.AvailableDayId">Delete</a>
+                </td>
+            </tr>
+        }
+    </table>
+    <p>
+        <a class="btn btn-secondary" asp-controller="AvailableDay" asp-action="Create">Add Available Day</a>
+    </p>
+</div>

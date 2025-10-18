@@ -1,0 +1,79 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = HomecareApp
+build_property.RootNamespace = HomecareApp
+build_property.ProjectDir = C:\OBLIG2_WEBAPP_H&R\Oblig2_WEBAPP_H-R\HomecareApp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\OBLIG2_WEBAPP_H&R\Oblig2_WEBAPP_H-R\HomecareApp
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/Appointment/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXBwb2ludG1lbnRcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/Appointment/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXBwb2ludG1lbnRcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/Appointment/Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXBwb2ludG1lbnRcVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/Appointment/Update.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXBwb2ludG1lbnRcVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/AvailableDay/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXZhaWxhYmxlRGF5XENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/AvailableDay/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXZhaWxhYmxlRGF5XERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/AvailableDay/Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXZhaWxhYmxlRGF5XFRhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/AvailableDay/Update.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXZhaWxhYmxlRGF5XFVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/Shared/_AppointmentTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BcHBvaW50bWVudFRhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/Shared/_AvailableDayTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BdmFpbGFibGVEYXlUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/OBLIG2_WEBAPP_H&R/Oblig2_WEBAPP_H-R/HomecareApp/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-oz6yxt6c5s
