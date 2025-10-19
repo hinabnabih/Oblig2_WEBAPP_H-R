@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HomecareApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+593e20ea328df97464359e3e9f0fe77ecbc63188")]
 [assembly: System.Reflection.AssemblyProductAttribute("HomecareApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HomecareApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

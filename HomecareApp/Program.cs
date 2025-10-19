@@ -9,7 +9,8 @@ builder.Services.AddControllersWithViews();
 // Register DbContext
 builder.Services.AddDbContext<HomecareDbContext>(options =>
 {
-    options.UseSqlite(builder.Configuration["ConnectionStrings:HomecareDbContextConnection"]);
+    options.UseSqlite(
+        builder.Configuration["ConnectionStrings:HomecareDbContextConnection"]);
 });
 
 var app = builder.Build();

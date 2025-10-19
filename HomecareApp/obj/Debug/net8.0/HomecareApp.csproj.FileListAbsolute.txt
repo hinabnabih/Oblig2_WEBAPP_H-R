@@ -131,3 +131,4 @@ C:\OBLIG2_WEBAPP_H&R\Oblig2_WEBAPP_H-R\HomecareApp\obj\Debug\net8.0\refint\Homec
 C:\OBLIG2_WEBAPP_H&R\Oblig2_WEBAPP_H-R\HomecareApp\obj\Debug\net8.0\HomecareApp.pdb
 C:\OBLIG2_WEBAPP_H&R\Oblig2_WEBAPP_H-R\HomecareApp\obj\Debug\net8.0\HomecareApp.genruntimeconfig.cache
 C:\OBLIG2_WEBAPP_H&R\Oblig2_WEBAPP_H-R\HomecareApp\obj\Debug\net8.0\ref\HomecareApp.dll
+C:\OBLIG2_WEBAPP_H&R\Oblig2_WEBAPP_H-R\HomecareApp\obj\Debug\net8.0\HomecareApp.sourcelink.json
